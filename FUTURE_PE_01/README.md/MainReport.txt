@@ -1,0 +1,83 @@
+~ The Velvet Cup – AI Website Copy Generator
+
+## Project Overview
+The Velvet Cup is a luxury-themed affordable café brand concept created as part of the Future Interns Prompt Engineering Internship Task 1.
+
+This project demonstrates how structured prompt engineering can be used to generate premium website copy, emotional branding content, and customer-focused messaging for modern local businesses.
+
+The cafe is designed around:
+- dreamy aesthetics
+- cozy ambience
+- affordable luxury
+- influencer-friendly interiors
+- modern cafe culture
+
+Located in Vizag, The Velvet Cup targets students, couples, creators, and young professionals.
+
+---
+
+## Project Objectives
+- Generate emotionally engaging homepage copy
+- Create a luxury yet affordable cafe brand identity
+- Demonstrate structured AI prompting workflow
+- Refine AI-generated content into realistic premium copy
+- Organize outputs professionally for GitHub documentation
+
+---
+
+## Tools Used
+- ChatGPT
+- Claude AI
+- Emergent AI
+- GitHub
+
+---
+
+## Project Structure
+
+### Prompts
+Contains structured prompts used for AI content generation.
+
+### Outputs
+Contains:
+- Brand identity
+- Raw AI-generated homepage copy
+- Copy strategy analysis
+- Human-refined homepage copy
+
+### Screenshots
+Reserved for website previews and UI screenshots.
+
+---
+
+## Key Features
+- Luxury-themed cafe branding
+- Emotion-driven website copy
+- Instagrammable cafe positioning
+- Couple-friendly ambience strategy
+- Affordable premium experience
+- AI-assisted content refinement workflow
+
+---
+
+## Learning Outcomes
+Through this project, I learned:
+- prompt engineering fundamentals
+- AI-assisted copywriting
+- brand positioning
+- emotional marketing
+- content refinement
+- structured project documentation
+
+---
+
+## Author
+Created by Guggilapu Senarita as part of the Future Interns Prompt Engineering Internship.
+
+---
+
+## Live Preview
+
+View the live café landing page prototype here:
+
+https://cafe-landing-pro.preview.emergentagent.com/

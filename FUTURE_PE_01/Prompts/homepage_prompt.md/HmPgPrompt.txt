@@ -1,0 +1,44 @@
+- Homepage Prompt – The Velvet Cup
+
+Act as a luxury hospitality brand strategist and premium website copywriter.
+
+- Create emotionally engaging homepage website copy for a cafe called “The Velvet Cup” located in Vizag.
+
+- Brand positioning:
+An affordable luxury café with joyful, uplifting, dreamy aesthetics, cozy ambience, influencer-friendly interiors, and modern minimal design.
+
+- Target audience:
+college students
+couples
+creators
+influencers
+young professionals
+
+- The cafe experience should feel:
+joyful
+vibing
+elegant
+trendy
+Instagrammable
+emotionally warm
+
+- The cafe operates from morning to night, offering:
+aesthetic coffee experiences
+hangout spaces
+affordable combo offers
+couple-friendly seating
+influencer collaborations
+day-to-night ambience transitions
+
+Generate:
+1.Hero headline
+2.Hero subheadline
+3.About section
+4.Signature experience section
+5.Why choose us section
+6.Featured combos section
+7.Instagrammable ambience section
+8.CTA section
+9.Short customer testimonial examples
+
+The writing should sound premium, modern, emotionally immersive, and website-ready.
